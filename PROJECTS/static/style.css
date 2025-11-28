@@ -1,0 +1,205 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: #d9f2ee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.form-card {
+  background: transparent;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.btn {
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  background: #0d29a8;
+  color: rgb(255, 255, 255);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #ffda0b;
+}
+
+.switch-link {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+  display: none;
+}
+
+/* -----------------------
+   Dashboard Styles
+----------------------- */
+.dashboard-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dashboard-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 0.8rem;
+  text-align: left;
+}
+
+table th {
+  background: #0d29a8;
+  color: #fff;
+}
+
+table tr:nth-child(even) {
+  background: #f5f5f5;
+}
+
+.logout-btn {
+  background: #e63946;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #d62828;
+}
+
+.add-form input[type="text"] {
+  margin-bottom: 0.5rem;
+  width: 100%;
+}
+
+
+
+
+
+
+/* Dashboard container gets wider */
+.dashboard-container {
+  width: 90%;
+  max-width: 1100px;   /* expands wider */
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+}
+
+.switch-link a {
+  color: #0d29a8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.switch-link a:hover {
+  color: #ffda0b;
+}
+
+/* Logout button */
+.logout-btn {
+  background: #e63946;      /* red */
+  color: #fff;
+  padding: 0.5rem 0.9rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background: #d62828;
+}
+
+/* If you prefer the same blue .btn style: */
+.logout-btn.btn {
+  background: #0d29a8; /* matches .btn */
+}
